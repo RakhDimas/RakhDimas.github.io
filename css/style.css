@@ -236,6 +236,7 @@ nav {
   font: 500 13px "JetBrains Mono", monospace;
 }
 .link-codigo { font-weight: 600; color: var(--verde-texto); text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; gap: 16px; }
 .aviso { font-weight: 600; color: var(--texto-suave); }
 
 /* ========== TRAJETÓRIA ========== */
